@@ -10,7 +10,7 @@ func main() {
 	monthOfBirth := 06
 	yearOfBirth := 2005
 	numberOfSiblings := 4
-	heightInMeters := 1.65
+	heightInMeters := 1.6546
 	zodiacSign := 'T'
 
 	fmt.Printf("Vor- und Nachname: %s %s\n", firstName, lastName)
